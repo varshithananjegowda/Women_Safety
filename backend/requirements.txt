@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+twilio
+firebase-admin
+librosa
+soundfile
+numpy
+python-multipart
